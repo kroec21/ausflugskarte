@@ -6,8 +6,10 @@ Routen für eine uMap-Karte. Jede Ebene der Karte lädt eine Datei hier als exte
 |---|---|
 | `wandern.geojson` | Wandern |
 | `fahrrad.geojson` | Fahrrad |
+| `klettern.geojson` | Klettern (Punkte) |
 
 URL für uMap: `https://raw.githubusercontent.com/kroec21/ausflugskarte/HEAD/<datei>.geojson`
 
-Eigenschaften je Route: `name`, `datum`, `km`, `hm`, `strava_id`, `description`.
+Eigenschaften je Route: `name`, `km`, `description` (Popup-Text), optional `datum`, `hm`, `strava_id`, `link`, `color`.
+Bestand aus Google My Maps „Ausflüge“ (Export 30.12.2026), ohne Touren mit Start oder Ziel an der Haustür.
 Neue Tour = ein Feature an die passende Datei anhängen. Kein Start/Ziel an der eigenen Haustür.
