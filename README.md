@@ -11,7 +11,7 @@ Routen für eine uMap-Karte. Jede Ebene der Karte lädt eine Datei hier als exte
 URL für uMap: `https://raw.githubusercontent.com/kroec21/ausflugskarte/HEAD/<datei>.geojson`
 
 Eigenschaften je Route: `name`, `km`, `description` (Popup-Text), optional `datum`, `hm`, `strava_id`, `link`, `color`.
-Bestand aus Google My Maps „Ausflüge“ (Export 30.12.2026), ohne Touren mit Start oder Ziel an der Haustür.
+Bestand aus Google My Maps „Ausflüge“ (Export 30.12.2026). Bei Touren ab der Haustür sind die ersten und letzten 500 m abgeschnitten.
 Neue Tour = ein Feature an die passende Datei anhängen. Kein Start/Ziel an der eigenen Haustür.
 
 ## GPX
